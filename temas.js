@@ -297,4 +297,33 @@ const TEMAS = {
     ],
   },
 
+  'midnight-opening-range': {
+    titulo: ['Midnight Opening Range', '完全ガイド'],
+    gancho: 'ニューヨーク時間 0時から30分は、まだエントリーしない。',
+    subgancho: 'その30分のレンジが、どこまで行くかを教えてくれる。ただし、使えるのは週に2回か3回。',
+    paginas: 27,
+    figuras: 32,
+    puntos: [
+      'ゴールドの一日を、最初から最後まで ― 1分足・5分足・15分足',
+      '<span class="en">First Presentation FVG</span>・<span class="en">Inversion FVG</span>・<span class="en">New York Opening Range</span>',
+      'ニューヨーク時間と日本時間の対応表つき',
+    ],
+    indice: [
+      '始まる前に ― この日は、どこへ向かっているのか',
+      '<span class="en">Midnight Opening Range</span> ― 最初の 30分',
+      'フィボナッチで、先のレベルを出す',
+      '-1.5 で、反応した',
+      '失敗した <span class="en">Fair Value Gap</span> ― 一つ目のトレード',
+      '<span class="en">First Presentation FVG</span> ― 最初に現れた一つ',
+      '7時 ― ニューヨークが始まる',
+      '5分足で見る ― なぜ、そこで反応したのか',
+      '残された <span class="en">Fair Value Gap</span> が、答えを決める',
+      '二つ目のトレード ― 2分で、終わった',
+      '15分足 ― 次は、どこで止まるか',
+      'どこまで伸びるか ― 二つのレンジを合わせる',
+      'もう一つのチャンスと、一日の終わり',
+      'まとめ',
+    ],
+  },
+
 };
